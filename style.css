@@ -1,0 +1,16 @@
+* {
+    color: gray;
+    background-color: lightgray;
+}
+h1 {
+     color: darkred;
+     background-color: lightpink;
+}
+a{
+    color: forestgreen;
+    background-color: lightyellow;
+}
+#Para{
+    color: teal;
+    background-color: lightyellow;
+}
